@@ -26,3 +26,12 @@ jobs:
           FILTER_TAGS: timeseries
 
         run: yarn start
+
+  # GitHub disables scheduled workflows after 60 days without repo activity.
+  # This job resets that timer on every run so the schedule keeps working.
+  keepalive:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - uses: liskin/gh-workflow-keepalive@v1
