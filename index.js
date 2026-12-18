@@ -38,6 +38,7 @@ const FIELDS_SENT_TO_ALGOLIA = [
   "tags",
   "ownerFirstName",
   "ownerLastName",
+  "updatedAt",
   "revisedAt",
   "versionPublishedAt",
 ];
